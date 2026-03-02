@@ -1,0 +1,14 @@
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\bin\Debug\net10.0\1001.exe
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\bin\Debug\net10.0\1001.deps.json
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\bin\Debug\net10.0\1001.runtimeconfig.json
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\bin\Debug\net10.0\1001.dll
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\bin\Debug\net10.0\1001.pdb
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.AssemblyInfoInputs.cache
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.AssemblyInfo.cs
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.csproj.CoreCompileInputs.cache
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.dll
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\refint\1001.dll
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.pdb
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\1001.genruntimeconfig.cache
+C:\Users\walac\Workspace\Beecrowd\Beecrowd\1001\obj\Debug\net10.0\ref\1001.dll
